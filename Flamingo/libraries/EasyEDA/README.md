@@ -1,6 +1,6 @@
 # EasyEDA project library
 
-This folder holds C-number imports for Flamingo. The older individually named libraries alongside it remain unchanged. EasyEDA imports share one symbol library and one footprint library; they do not need a separate folder for every component.
+This folder holds the shared EasyEDA symbols, footprints and models used by Flamingo. Use the [schematic BOM](../../flamingo.csv) to identify active references and supplier codes and the [build plan](../../SCHEMATIC_BUILD_PLAN.md) for placement and release checks.
 
 ```text
 libraries/EasyEDA/
@@ -37,10 +37,15 @@ Restart the importer after this setup. Plugin updates may overwrite this adjustm
 
 The original plugin and library files were backed up outside the repository at `C:/Users/sikap/AppData/Local/Temp/flamingo-library-backup-20261114-221617`.
 
-## Current import
+## Active footprint references
 
-| C-number | Symbol | Footprint |
+| Reference | C-number | Assigned footprint |
 |---|---|---|
-| C431092 | `EasyEDA:XT30PW-M` | `EasyEDA:CONN-TH_XT30PW-M` |
+| J4, J10 | C431092 | `EasyEDA:CONN-TH_XT30PW-M` |
+| J2 | C720505 | `EasyEDA:TF-SMD_TF-115-BCP9` |
+| J3 | C2927037 | `EasyEDA:USB-TYPE-C-SMD_C9900008089` |
+| 4pinJST1 | C160404 | `EasyEDA:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN` |
+| U1 | C129331 | `EasyEDA:VQFN-16_L3.0-W3.0-P0.50-TL-EP` |
+| C8 | C3344 | `EasyEDA:CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD` |
 
-This is the through-hole, right-angle XT30PW-M30.G.Y. Importing CAD does not validate polarity, pad dimensions or current stock.
+The active schematic also uses standard KiCad footprints. Use the BOM to identify which library supplies each footprint. Confirm land dimensions, mating views and polarity against the exact purchased part before releasing the PCB.

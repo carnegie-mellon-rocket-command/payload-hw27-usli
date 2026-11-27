@@ -421,7 +421,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -21.59 11.43 0)
 					(length 2.54)
 					(name "GND"
@@ -439,7 +439,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -21.59 8.89 0)
 					(length 2.54)
 					(name "3V3"
@@ -457,7 +457,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -21.59 6.35 0)
 					(length 2.54)
 					(name "EN"
@@ -475,7 +475,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 3.81 0)
 					(length 2.54)
 					(name "IO4"
@@ -493,7 +493,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 1.27 0)
 					(length 2.54)
 					(name "IO5"
@@ -511,7 +511,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 -1.27 0)
 					(length 2.54)
 					(name "IO6"
@@ -529,7 +529,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 -3.81 0)
 					(length 2.54)
 					(name "IO7"
@@ -547,7 +547,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 -6.35 0)
 					(length 2.54)
 					(name "IO15"
@@ -565,7 +565,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 -8.89 0)
 					(length 2.54)
 					(name "IO16"
@@ -583,7 +583,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 -11.43 0)
 					(length 2.54)
 					(name "IO17"
@@ -601,7 +601,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 -13.97 0)
 					(length 2.54)
 					(name "IO18"
@@ -619,7 +619,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 -16.51 0)
 					(length 2.54)
 					(name "IO8"
@@ -637,7 +637,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 -19.05 0)
 					(length 2.54)
 					(name "IO19"
@@ -655,7 +655,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -21.59 -21.59 0)
 					(length 2.54)
 					(name "IO20"
@@ -673,7 +673,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -12.7 -35.56 90)
 					(length 2.54)
 					(name "IO3"
@@ -691,7 +691,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -10.16 -35.56 90)
 					(length 2.54)
 					(name "IO46"
@@ -709,7 +709,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -7.62 -35.56 90)
 					(length 2.54)
 					(name "IO9"
@@ -727,7 +727,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -5.08 -35.56 90)
 					(length 2.54)
 					(name "IO10"
@@ -745,7 +745,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -2.54 -35.56 90)
 					(length 2.54)
 					(name "IO11"
@@ -763,7 +763,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 0 -35.56 90)
 					(length 2.54)
 					(name "IO12"
@@ -781,7 +781,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 2.54 -35.56 90)
 					(length 2.54)
 					(name "IO13"
@@ -799,7 +799,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 5.08 -35.56 90)
 					(length 2.54)
 					(name "IO14"
@@ -817,7 +817,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 7.62 -35.56 90)
 					(length 2.54)
 					(name "IO21"
@@ -835,7 +835,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 10.16 -35.56 90)
 					(length 2.54)
 					(name "IO47"
@@ -853,7 +853,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 12.7 -35.56 90)
 					(length 2.54)
 					(name "IO48"
@@ -871,7 +871,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 15.24 -35.56 90)
 					(length 2.54)
 					(name "IO45"
@@ -889,7 +889,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 -21.59 180)
 					(length 2.54)
 					(name "IO0"
@@ -907,7 +907,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 -19.05 180)
 					(length 2.54)
 					(name "IO35"
@@ -925,7 +925,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 -16.51 180)
 					(length 2.54)
 					(name "IO36"
@@ -943,7 +943,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 -13.97 180)
 					(length 2.54)
 					(name "IO37"
@@ -961,7 +961,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 -11.43 180)
 					(length 2.54)
 					(name "IO38"
@@ -979,7 +979,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 -8.89 180)
 					(length 2.54)
 					(name "IO39"
@@ -997,7 +997,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 -6.35 180)
 					(length 2.54)
 					(name "IO40"
@@ -1015,7 +1015,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 -3.81 180)
 					(length 2.54)
 					(name "IO41"
@@ -1033,7 +1033,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 -1.27 180)
 					(length 2.54)
 					(name "IO42"
@@ -1051,7 +1051,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 1.27 180)
 					(length 2.54)
 					(name "RXD0"
@@ -1069,7 +1069,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 3.81 180)
 					(length 2.54)
 					(name "TXD0"
@@ -1087,7 +1087,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 6.35 180)
 					(length 2.54)
 					(name "IO2"
@@ -1105,7 +1105,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 21.59 8.89 180)
 					(length 2.54)
 					(name "IO1"
@@ -1123,7 +1123,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 21.59 11.43 180)
 					(length 2.54)
 					(name "GND"
@@ -1141,7 +1141,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 21.59 15.24 180)
 					(length 2.54)
 					(name "GND"
@@ -1278,16 +1278,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "add decoupling cap\n"
-		(exclude_from_sim no)
-		(at 72.644 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "5d47fe22-0bd7-4896-840c-6985753042e2")
-	)
 	(text "PSRAM DONT TOUCH\n"
 		(exclude_from_sim no)
 		(at 149.352 73.406 0)
@@ -1297,6 +1287,18 @@
 			)
 		)
 		(uuid "828a3843-0bf1-4147-a313-449b55dad2ac")
+	)
+	(junction
+		(at 72.39 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4abb8ede-66c3-4ad7-895c-3777bf136c65")
+	)
+	(junction
+		(at 67.31 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c71e370a-6e18-4ece-a2e9-4298a6eae0c5")
 	)
 	(no_connect
 		(at 138.43 71.12)
@@ -1324,7 +1326,17 @@
 	)
 	(wire
 		(pts
-			(xy 55 101.19) (xy 55 96.11)
+			(xy 60.96 48.26) (xy 95.25 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c23d341-ca96-49f1-af6a-c2ff891b7418")
+	)
+	(wire
+		(pts
+			(xy 54.61 101.6) (xy 54.61 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1334,7 +1346,7 @@
 	)
 	(wire
 		(pts
-			(xy 55 108.81) (xy 55 113.89)
+			(xy 54.61 109.22) (xy 54.61 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1354,7 +1366,7 @@
 	)
 	(global_label "ESP_EN"
 		(shape bidirectional)
-		(at 55 113.89 0)
+		(at 54.61 114.3 0)
 		(effects
 			(font
 				(size 1 1)
@@ -1363,7 +1375,7 @@
 		)
 		(uuid "6cf3b182-c38b-46c3-969d-63bb7ec76e43")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55 113.89 0)
+			(at 54.61 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1376,7 +1388,7 @@
 	)
 	(global_label "3V3"
 		(shape input)
-		(at 95.25 48.26 180)
+		(at 60.96 48.26 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1386,7 +1398,7 @@
 		)
 		(uuid "9182849c-ed55-42f9-9877-0bbf69d9dec9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.7572 48.26 0)
+			(at 54.61 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1422,7 +1434,7 @@
 	)
 	(global_label "3V3"
 		(shape bidirectional)
-		(at 55 96.11 0)
+		(at 54.61 96.52 0)
 		(effects
 			(font
 				(size 1 1)
@@ -1431,7 +1443,7 @@
 		)
 		(uuid "eb0cf31b-c53e-4530-ab55-6e706620b568")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 55 96.11 0)
+			(at 54.61 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1805,7 +1817,7 @@
 				)
 			)
 		)
-		(property "Value" "ESP32-S3-WROOM-1"
+		(property "Value" "ESP32-S3-WROOM-1-N16R8"
 			(at 116.84 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2014,8 +2026,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 55 105 0)
+		(lib_id "power:GND")
+		(at 72.39 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2023,40 +2035,43 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "27cd968a-7fd9-406d-9f87-db759fae9e55")
-		(property "Reference" "R30"
-			(at 60 101 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 60 103 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 60 105 0)
+		(fields_autoplaced yes)
+		(uuid "183e6ea7-d0df-470f-a517-11ea151997d5")
+		(property "Reference" "#PWR057"
+			(at 39.37 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 72.39 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
 		(property "Datasheet" ""
-			(at 55 105 0)
+			(at 45.72 27.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2065,8 +2080,9 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 55 105 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 45.72 27.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2074,17 +2090,107 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "e0b157b3-7fbf-4a5f-ac29-cf135d98b563")
 		)
 		(pin "1"
-			(uuid "cbda756e-5bed-4681-91f3-be8f86c9cad7")
+			(uuid "5fe08609-c92c-440b-a940-18cd2dfd4d9d")
 		)
 		(instances
 			(project "flamingo"
 				(path "/817f49eb-0105-475d-aa60-c8a0ced591cc/91741965-6759-4532-86dd-7c4d063ae6ad"
-					(reference "R30")
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 54.61 105.41 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24481e45-38da-412b-8734-6b2c3b07a575")
+		(property "Reference" "R20"
+			(at 57.15 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 57.15 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 55.118 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 53.34 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 53.34 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db482756-c125-4de7-b4f2-59f5ac129c8c")
+		)
+		(pin "2"
+			(uuid "a33b9b84-9c5f-4964-ac9c-de470ab46603")
+		)
+		(instances
+			(project "flamingo"
+				(path "/817f49eb-0105-475d-aa60-c8a0ced591cc/91741965-6759-4532-86dd-7c4d063ae6ad"
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -2243,6 +2349,270 @@
 			(project "flamingo"
 				(path "/817f49eb-0105-475d-aa60-c8a0ced591cc/91741965-6759-4532-86dd-7c4d063ae6ad"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 67.31 52.07 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "688d8b0c-3ab2-4458-a887-90a40d44f919")
+		(property "Reference" "C13"
+			(at 63.5 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 63.5 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 66.3448 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 67.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C28233"
+			(at 67.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "10dadc1d-95a4-4905-bf2e-0b0fe0a576c0")
+		)
+		(pin "1"
+			(uuid "fd959fa2-0f64-4472-a4a2-f066cbc25f05")
+		)
+		(instances
+			(project "flamingo"
+				(path "/817f49eb-0105-475d-aa60-c8a0ced591cc/91741965-6759-4532-86dd-7c4d063ae6ad"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 72.39 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ab0e810-6cfb-4e77-803b-375f2788503e")
+		(property "Reference" "C15"
+			(at 76.2 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 76.2 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 73.3552 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 72.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 72.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "69730688-299d-4bbd-83b6-a2a14d14ce33")
+		)
+		(pin "1"
+			(uuid "e13c735b-571b-454c-8432-212ad6991cff")
+		)
+		(instances
+			(project "flamingo"
+				(path "/817f49eb-0105-475d-aa60-c8a0ced591cc/91741965-6759-4532-86dd-7c4d063ae6ad"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 67.31 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a82bce45-a4be-4c9d-bc45-11679ec0d94c")
+		(property "Reference" "#PWR056"
+			(at 34.29 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 67.31 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 40.64 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7c28ae3-0495-453e-acdd-ba8042bcbb34")
+		)
+		(instances
+			(project "flamingo"
+				(path "/817f49eb-0105-475d-aa60-c8a0ced591cc/91741965-6759-4532-86dd-7c4d063ae6ad"
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)

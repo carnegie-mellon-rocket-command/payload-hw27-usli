@@ -599,7 +599,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 -1.27 180)
 					(length 3.81)
 					(name "A"
@@ -617,7 +617,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 -1.27 0)
 					(length 3.81)
 					(name "K"
@@ -874,7 +874,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "G"
@@ -892,7 +892,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 -5.08 90)
 					(length 2.54)
 					(name "S"
@@ -910,7 +910,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 5.08 270)
 					(length 2.54)
 					(name "D"
@@ -1107,7 +1107,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 -1.27 0)
 					(length 3.81)
 					(name "-"
@@ -1125,7 +1125,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 -1.27 180)
 					(length 3.81)
 					(name "+"
@@ -1308,7 +1308,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 -1.27 0)
 					(length 2.54)
 					(name "1"
@@ -1326,7 +1326,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 -1.27 180)
 					(length 2.54)
 					(name "2"
@@ -1470,28 +1470,10 @@
 		(uuid "3133c3a3-3944-4bce-adea-e65ef95f2930")
 	)
 	(junction
-		(at 139.7 129.54)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9ae4be72-a214-4297-aa49-c08737bcac31")
-	)
-	(junction
-		(at 151.13 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a4b0a570-fa1b-4664-bc7a-64575ccd717f")
-	)
-	(junction
 		(at 76.2 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a754310c-33e9-43b6-9065-ee2ff34cbb8f")
-	)
-	(junction
-		(at 186.69 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fde01b1d-188e-49aa-ab41-885b39c763c8")
 	)
 	(wire
 		(pts
@@ -1515,7 +1497,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 116.84) (xy 139.7 129.54)
+			(xy 139.7 116.84) (xy 139.7 130.81)
 		)
 		(stroke
 			(width 0)
@@ -1575,36 +1557,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 130.81) (xy 139.7 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab71d625-0056-47df-bda2-cc30444e619e")
-	)
-	(wire
-		(pts
-			(xy 151.13 116.84) (xy 152.4 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac30e4fe-4a5f-4e3b-b1bb-3ed03c1feb8d")
-	)
-	(wire
-		(pts
-			(xy 139.7 129.54) (xy 140.97 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2b4096e-e1dd-4744-94c7-4a667bc06c4a")
-	)
-	(wire
-		(pts
 			(xy 139.7 142.24) (xy 139.7 130.81)
 		)
 		(stroke
@@ -1612,16 +1564,6 @@
 			(type default)
 		)
 		(uuid "b4317c60-1fe6-4d3b-a5a0-0877fa4635f1")
-	)
-	(wire
-		(pts
-			(xy 185.42 128.27) (xy 186.69 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8761810-7cb6-4416-b7ac-e21748d01f95")
 	)
 	(label "LED_RETURN"
 		(at 76.2 119.38 0)
@@ -1655,7 +1597,7 @@
 		)
 		(uuid "2a72c432-33d5-431e-8227-ffedf3c2e80c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 202.0728 128.27 0)
+			(at 201.93 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1679,7 +1621,7 @@
 		)
 		(uuid "bde1eb20-8905-4d14-820e-a3606a66b9eb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.1272 88.9 0)
+			(at 128.27 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2266,7 +2208,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42c19ee1-ea52-4b1f-a93f-fa1ec73ad0ee")
@@ -2292,7 +2234,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
 			(at 139.7 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2316,6 +2258,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 139.7 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly" "Hand solder"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2497,7 +2450,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_01005_0402Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 190.5 126.492 90)
 			(hide yes)
 			(show_name no)
@@ -2667,7 +2620,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_01005_0402Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 154.94 115.062 90)
 			(hide yes)
 			(show_name no)
@@ -2940,7 +2893,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-2012SURC"
+		(property "Value" "0805R"
 			(at 143.51 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3064,7 +3017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_01005_0402Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 154.94 140.462 90)
 			(hide yes)
 			(show_name no)

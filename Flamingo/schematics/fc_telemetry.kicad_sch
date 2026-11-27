@@ -126,7 +126,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -3.81 3.81 270)
 					(length 2.54)
 					(name "1"
@@ -144,7 +144,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -1.27 3.81 270)
 					(length 2.54)
 					(name "2"
@@ -162,7 +162,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 1.27 3.81 270)
 					(length 2.54)
 					(name "3"
@@ -180,7 +180,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 3.81 3.81 270)
 					(length 2.54)
 					(name "4"
@@ -198,7 +198,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 8.89 3.81 270)
 					(length 2.54)
 					(name "5"
@@ -216,7 +216,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -8.89 3.81 270)
 					(length 2.54)
 					(name "6"

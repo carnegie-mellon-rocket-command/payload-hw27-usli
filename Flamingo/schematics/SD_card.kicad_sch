@@ -432,7 +432,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 15.24 0)
 					(length 2.54)
 					(name "DATA2"
@@ -450,7 +450,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 12.7 0)
 					(length 2.54)
 					(name "CD/DATA3"
@@ -468,7 +468,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 10.16 0)
 					(length 2.54)
 					(name "CMD"
@@ -486,7 +486,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 7.62 0)
 					(length 2.54)
 					(name "VDD"
@@ -504,7 +504,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 5.08 0)
 					(length 2.54)
 					(name "CLK"
@@ -522,7 +522,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 2.54 0)
 					(length 2.54)
 					(name "VSS"
@@ -540,7 +540,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 0 0)
 					(length 2.54)
 					(name "DAT0"
@@ -558,7 +558,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 -2.54 0)
 					(length 2.54)
 					(name "DAT1"
@@ -576,7 +576,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 -5.08 0)
 					(length 2.54)
 					(name "CD"
@@ -594,7 +594,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 -7.62 0)
 					(length 2.54)
 					(name "GND"
@@ -612,7 +612,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 -10.16 0)
 					(length 2.54)
 					(name "GND"
@@ -630,7 +630,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 -12.7 0)
 					(length 2.54)
 					(name "GND"
@@ -648,7 +648,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -10.16 -15.24 0)
 					(length 2.54)
 					(name "GND"
@@ -785,7 +785,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "CLK has no pull-up. Add local supply decoupling before release."
+	(text "CLK is driven by the MCU. Place C12 and C17 close to J2 VDD."
 		(exclude_from_sim no)
 		(at 45.72 149.86 0)
 		(effects
@@ -876,12 +876,6 @@
 		(uuid "5de63e7f-2822-434b-b22b-5e0c20d52f47")
 	)
 	(junction
-		(at 133.35 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6cf7c2ce-94e5-4756-8c8a-c26c509bc4ff")
-	)
-	(junction
 		(at 55.88 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -892,6 +886,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8df37bd3-3742-4d0e-b838-330c7ca7da4b")
+	)
+	(junction
+		(at 133.35 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ac0efb5-581a-4c98-a6c9-55abcfd351f2")
 	)
 	(junction
 		(at 165.1 110.49)
@@ -941,7 +941,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 92.71) (xy 175.26 92.71)
+			(xy 128.27 92.71) (xy 133.35 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1021,6 +1021,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 92.71) (xy 175.26 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64109ad0-9ab9-4e91-80fc-c09c500ea38d")
+	)
+	(wire
+		(pts
 			(xy 55.88 101.6) (xy 72.39 101.6)
 		)
 		(stroke
@@ -1038,16 +1048,6 @@
 			(type default)
 		)
 		(uuid "7ace65df-9253-43ec-8fb9-ebf44387eea8")
-	)
-	(wire
-		(pts
-			(xy 128.27 92.71) (xy 133.35 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80186ce3-a80f-48e4-af02-dd42bc135192")
 	)
 	(wire
 		(pts
@@ -1348,99 +1348,6 @@
 		(uuid "f610973b-4bc0-468d-82d5-6bf91da05c4a")
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 133.35 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "07756a0d-65c2-4f77-8298-a7c6d124cd2e")
-		(property "Reference" "C13"
-			(at 137.16 95.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 137.16 97.7899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 134.3152 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 133.35 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 133.35 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0c13fab1-4cc0-48df-86b4-30dee8c5ac67")
-		)
-		(pin "1"
-			(uuid "883abdfa-cee9-4216-b9b4-f11de327f070")
-		)
-		(instances
-			(project "flamingo"
-				(path "/817f49eb-0105-475d-aa60-c8a0ced591cc/fb90ee25-3c1e-4d92-bbd0-6c03b8c2e035"
-					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 76.2 63.5 90)
 		(unit 1)
@@ -1604,6 +1511,99 @@
 			(project "flamingo"
 				(path "/817f49eb-0105-475d-aa60-c8a0ced591cc/fb90ee25-3c1e-4d92-bbd0-6c03b8c2e035"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 133.35 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31771639-6dc9-4737-b981-386b227df958")
+		(property "Reference" "C17"
+			(at 137.16 95.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 137.16 97.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 134.3152 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 133.35 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 133.35 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "62ee5747-2ad4-449d-8d10-86b4ea0bbb7b")
+		)
+		(pin "1"
+			(uuid "c1d42b23-44a5-4a9c-b38a-f2c2bda7576e")
+		)
+		(instances
+			(project "flamingo"
+				(path "/817f49eb-0105-475d-aa60-c8a0ced591cc/fb90ee25-3c1e-4d92-bbd0-6c03b8c2e035"
+					(reference "C17")
 					(unit 1)
 				)
 			)

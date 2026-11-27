@@ -11,7 +11,7 @@
 		(comment 1 "Designed by Simon Kaplinsky")
 	)
 	(lib_symbols
-		(symbol "Connector:Conn_01x05_Pin"
+		(symbol "EasyEDA:Laser_1x05"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -95,7 +95,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Connector_JST:*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -106,7 +106,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x05_Pin_1_1"
+			(symbol "Laser_1x05_1_1"
 				(rectangle
 					(start 0.8636 5.207)
 					(end 0 4.953)
@@ -431,12 +431,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(junction
-		(at 110.49 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fafb5da3-bec5-4665-88ba-3f995c8cf96d")
-	)
 	(no_connect
 		(at 83.82 83.82)
 		(uuid "651b0b85-969e-46cc-8fd5-1533c27c9ad8")
@@ -473,16 +467,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 74.93) (xy 110.49 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b81c7b26-cd24-4f4b-8d54-7489efeeb047")
-	)
-	(wire
-		(pts
 			(xy 83.82 78.74) (xy 96.52 78.74)
 		)
 		(stroke
@@ -501,7 +485,7 @@
 		)
 		(uuid "eae82d9d-125a-430c-b9ec-93ac685d403b")
 	)
-	(global_label "SYS_5V"
+	(global_label "3V3"
 		(shape input)
 		(at 96.52 76.2 0)
 		(fields_autoplaced yes)
@@ -511,9 +495,9 @@
 			)
 			(justify left)
 		)
-		(uuid "efa49da6-2ad5-4867-bf86-8848fd82caef")
+		(uuid "13f81425-a3ef-44de-bac3-ff453b9644ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.8033 76.2 0)
+			(at 103.0128 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -525,8 +509,8 @@
 			)
 		)
 	)
-	(hierarchical_label "LASER_RX"
-		(shape output)
+	(hierarchical_label "LASER_TX"
+		(shape input)
 		(at 96.52 81.28 0)
 		(effects
 			(font
@@ -534,10 +518,10 @@
 			)
 			(justify left)
 		)
-		(uuid "83bd8af5-cf9f-4450-b904-11494f2f6619")
+		(uuid "2573aabd-bd03-4fc6-8edb-2c46960775f4")
 	)
-	(hierarchical_label "LASER_TX"
-		(shape input)
+	(hierarchical_label "LASER_RX"
+		(shape output)
 		(at 96.52 78.74 0)
 		(effects
 			(font
@@ -545,10 +529,10 @@
 			)
 			(justify left)
 		)
-		(uuid "a1973c30-aa21-4c7c-bcc7-072d73e1d239")
+		(uuid "a3ee6332-ce4e-49a1-a1c3-8bca123a7bc9")
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x05_Pin")
+		(lib_id "EasyEDA:Laser_1x05")
 		(at 78.74 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -603,6 +587,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated"
 			(at 78.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector_JST:*"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
