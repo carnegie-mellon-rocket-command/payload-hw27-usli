@@ -232,7 +232,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C157919"
+			(property "LCSC Part #" "C157919"
 				(at 0 -24.13 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -755,7 +755,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21049175-1b40-4793-959e-384b25984c82")
-		(property "Reference" "CN?"
+		(property "Reference" "CN2"
 			(at 99.06 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -832,7 +832,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C157919"
+		(property "LCSC Part #" "C157919"
 			(at 91.44 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -864,7 +864,7 @@
 		(instances
 			(project "flamingo"
 				(path "/817f49eb-0105-475d-aa60-c8a0ced591cc/40dd17db-c6fb-4a01-a68d-1434f55a08fb"
-					(reference "CN?")
+					(reference "CN2")
 					(unit 1)
 				)
 			)
@@ -1016,7 +1016,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17414"
+		(property "LCSC Part #" "C17414"
 			(at 149.86 124.46 0)
 			(hide yes)
 			(show_name no)

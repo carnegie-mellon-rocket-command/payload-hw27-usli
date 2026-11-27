@@ -92,7 +92,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C160404"
+			(property "LCSC Part #" "C160404"
 				(at 0 -13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -657,7 +657,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C160404"
+		(property "LCSC Part #" "C160404"
 			(at 120.65 81.28 0)
 			(hide yes)
 			(show_name no)

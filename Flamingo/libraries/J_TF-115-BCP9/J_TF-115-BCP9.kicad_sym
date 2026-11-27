@@ -83,7 +83,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C720505"
+		(property "LCSC Part #" "C720505"
 			(at 0 -33.02 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -90,7 +90,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C49318454"
+			(property "LCSC Part #" "C49318454"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -245,7 +245,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C499762"
+			(property "LCSC Part #" "C499762"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -412,7 +412,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C3344"
+			(property "LCSC Part #" "C3344"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -627,7 +627,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C8678"
+			(property "LCSC Part #" "C8678"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1057,7 +1057,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C499762"
+		(property "LCSC Part #" "C499762"
 			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -1170,7 +1170,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C8678"
+		(property "LCSC Part #" "C8678"
 			(at 113.03 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1283,7 +1283,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C49318454"
+		(property "LCSC Part #" "C49318454"
 			(at 101.6 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1398,7 +1398,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3344"
+		(property "LCSC Part #" "C3344"
 			(at 102.87 78.74 0)
 			(hide yes)
 			(show_name no)
