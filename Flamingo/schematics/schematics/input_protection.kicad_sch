@@ -9,7 +9,7 @@
 		(comment 1 "Designed by Simon Kaplinsky")
 	)
 	(lib_symbols
-		(symbol "EasyEDA:MF-R160"
+		(symbol "EasyEDA:1812L150_33V"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -25,7 +25,7 @@
 					)
 				)
 			)
-			(property "Value" "MF-R160"
+			(property "Value" "1812L150/33V"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -35,7 +35,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA:FUSE-TH_L10.2-W3.0-P5.10-D0.8-S1.20"
+			(property "Footprint" "EasyEDA:F1812"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -46,7 +46,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/PTC-Fuse_BOURNS_MF-R160_BOURNS-MF-R160_C208483.html"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C49318454.pdf"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -68,7 +68,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "BOURNS"
+			(property "Manufacturer" "YTL(亚特联)"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -79,7 +79,7 @@
 					)
 				)
 			)
-			(property "MPN" "MF-R160"
+			(property "MPN" "1812L150/33V"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,7 +90,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C208483"
+			(property "LCSC Part" "C49318454"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -101,18 +101,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Resettable Fuses"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MF-R160_0_1"
+			(symbol "1812L150_33V_0_1"
 				(rectangle
 					(start -2.54 1.02)
 					(end 2.54 -1.02)
@@ -136,7 +125,7 @@
 						(type none)
 					)
 				)
-				(pin passive line
+				(pin unspecified line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
@@ -154,7 +143,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin unspecified line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -1208,7 +1197,7 @@
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA:MF-R160")
+		(lib_id "EasyEDA:1812L150_33V")
 		(at 101.6 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -1218,7 +1207,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5afb2f49-1708-477c-b7a3-9509bf8a808d")
+		(uuid "33faf258-3b82-44a0-8cf1-eb0a631380e6")
 		(property "Reference" "F1"
 			(at 101.6 68.58 0)
 			(show_name no)
@@ -1229,7 +1218,7 @@
 				)
 			)
 		)
-		(property "Value" "MF-R160"
+		(property "Value" "1812L150/33V"
 			(at 101.6 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1239,7 +1228,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA:FUSE-TH_L10.2-W3.0-P5.10-D0.8-S1.20"
+		(property "Footprint" "EasyEDA:F1812"
 			(at 101.6 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1250,7 +1239,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/PTC-Fuse_BOURNS_MF-R160_BOURNS-MF-R160_C208483.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C49318454.pdf"
 			(at 101.6 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1272,7 +1261,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "BOURNS"
+		(property "Manufacturer" "YTL(亚特联)"
 			(at 101.6 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1283,7 +1272,7 @@
 				)
 			)
 		)
-		(property "MPN" "MF-R160"
+		(property "MPN" "1812L150/33V"
 			(at 101.6 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1294,7 +1283,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C208483"
+		(property "LCSC Part" "C49318454"
 			(at 101.6 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1306,10 +1295,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "145c8b7f-150a-404f-b71a-1dce54b2a9b7")
+			(uuid "f42015a9-4232-46f9-8918-4d70aa76f587")
 		)
 		(pin "1"
-			(uuid "0e7d41eb-5b10-483b-bfe0-8d67cd3c56dc")
+			(uuid "63463465-77c0-47a7-badf-b15cfe1c8a36")
 		)
 		(instances
 			(project "flamingo"

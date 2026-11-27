@@ -7,7 +7,7 @@ Shape{
             diffuseColor 0.6980392156862745 0.6980392156862745 0.6980392156862745
             specularColor 0.7529411764705882 0.7529411764705882 0.7529411764705882
             ambientIntensity 1.0
-            transparency 1.0
+            transparency 0.0
             shininess 0.5
         }
     }
@@ -30,7 +30,7 @@ Shape{
             diffuseColor 0.2 0.2 0.2
             specularColor 0.7529411764705882 0.7529411764705882 0.7529411764705882
             ambientIntensity 1.0
-            transparency 1.0
+            transparency 0.0
             shininess 0.5
         }
     }
@@ -53,7 +53,7 @@ Shape{
             diffuseColor 0.5490196078431373 0.30980392156862746 0.21176470588235294
             specularColor 0.7529411764705882 0.7529411764705882 0.7529411764705882
             ambientIntensity 1.0
-            transparency 1.0
+            transparency 0.0
             shininess 0.5
         }
     }
@@ -76,7 +76,7 @@ Shape{
             diffuseColor 1.0 1.0 1.0
             specularColor 0.7529411764705882 0.7529411764705882 0.7529411764705882
             ambientIntensity 1.0
-            transparency 1.0
+            transparency 0.0
             shininess 0.5
         }
     }

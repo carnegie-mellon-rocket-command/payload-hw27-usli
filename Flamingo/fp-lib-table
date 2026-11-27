@@ -18,4 +18,5 @@
 	(lib (name "J_TF-115-BCP9") (type "KiCad") (uri "${KIPRJMOD}/libraries/J_TF-115-BCP9/footprints.pretty") (options "") (descr ""))
 	(lib (name "LED_LTST-C193KRKT-5A") (type "KiCad") (uri "${KIPRJMOD}/libraries/LED_LTST-C193KRKT-5A/footprints.pretty") (options "") (descr ""))
 	(lib (name "EasyEDA") (type "KiCad") (uri "${KIPRJMOD}/libraries/EasyEDA/EasyEDA.pretty") (options "") (descr ""))
+	(lib (name "FlamingoMountingHoles") (type "KiCad") (uri "${KIPRJMOD}/libraries/FlamingoMountingHoles.pretty") (options "") (descr "Unmodified M3 footprint by KiCad library contributors. CC BY-SA 4.0 with KiCad library exception. https://www.kicad.org/libraries/license/"))
 )
