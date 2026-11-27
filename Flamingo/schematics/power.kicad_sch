@@ -1840,7 +1840,7 @@
 			)
 		)
 	)
-	(global_label "+3V3"
+	(global_label "3V3"
 		(shape input)
 		(at 97.79 107.95 90)
 		(fields_autoplaced yes)

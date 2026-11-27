@@ -1259,7 +1259,7 @@
 		)
 		(uuid "ff7fac1e-9221-4cbb-9895-c90c4b0df9aa")
 	)
-	(global_label "+3V3"
+	(global_label "3V3"
 		(shape input)
 		(at 118.11 44.45 180)
 		(effects
@@ -1281,7 +1281,7 @@
 			)
 		)
 	)
-	(global_label "+3V3"
+	(global_label "3V3"
 		(shape input)
 		(at 55.88 55.88 90)
 		(effects

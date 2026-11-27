@@ -239,3 +239,36 @@ All three LED cathodes return to LED_RETURN rather than directly to GND. Each LE
 Firmware defaults DIAG_LED_EN LOW, initializes status outputs LOW, and enables diagnostics only when explicitly requested. On disable, drive status outputs LOW and then deassert DIAG_LED_EN. Do not implement an always-on rail indicator elsewhere. With diagnostics disabled there is intentionally no visible power indication; use test pads/meter during bring-up. Verify off-state leakage/ghosting and LED behavior through reset, boot and firmware update. This gate controls only LEDs, not ESP32 reset, camera power or programmer signals.
 
 GPIO17 is removed from general expansion: the proposed2x5 GPIO header now exposes6,11-16 (seven GPIOs), with pin10 reassigned to GND. Diagnostics reservations:17 enable,21 heartbeat, optional18 fault,43/44 recovery UART. Planned only; schematic implementation pending.
+
+## Saved schematic review - 2026-11-23
+
+Read active-sheet text notes and exported the full active hierarchy netlist/ERC. This is a review, not a circuit modification or hardware sign-off. Current module reference is U5. Findings below supersede earlier completion claims where they conflict.
+
+### Blocking fixes
+
+- Unify3.3V naming: +3V3 is the U3 output/core/SD rail;3V3 separately feeds camera/debug/expansion and has no source. Rename to one intended net throughout and re-export; do not join unrelated voltage rails by appearance.
+- Replace L1/C1043 (2.2uH,50mA) and L2/C1046 (10uH,15mA) with converter-appropriate power inductors. Calculate peak/saturation and RMS current, DCR and footprint from actual selected parts. Existing0805 small-signal parts are unsuitable.
+- R15/R16/R17 currently use R_01005_0402Metric, but selected C25117/C11702 parts are imperial0402. Use R_0402_1005Metric if retaining these parts. User chose1k for every LED: change R15 from470 to1k and update its purchasing code accordingly.
+- J6/J7/J8/J9 have no footprint. Choose exact mating connectors, verify pad numbering and assign footprints. Check J7 Top_Bottom numbering against intended odd/even header convention.
+
+### Capacitors and regulator review
+
+- Add local22uF plus100nF ceramic decoupling between U5 pad2 and GND, close to the module; >=6.3V, check effective capacitance. Espressif module reference Figure9-1 uses22uF/100nF. C36 is EN timing, not supply decoupling.
+- SD C12=100nF/C13=10uF already connect to VDD/GND; no duplicates needed. Mark its stale add-decoupling note complete and place them near J2.
+- U3 has C1=10uF input/C2=22uF output. U2 has C9/C10=4.7uF inputs and C11=100uF output. These are drawn; finish placement, voltage/DC-bias/ripple checks and current/inrush budget rather than blindly adding duplicate capacitors.
+- U4 has C3=10uF/C6=100nF input, C4/C5=22uF output, C7=100nF BOOT-to-SW. Review75pF C0G feedforward across upper FB resistor R18 for the TI5V/44uF ceramic reference network and verify loop stability. This is compensation, not a rail bypass capacitor.
+- U4 feedback is connected as100k upper and10k+3.3k lower: calculated5.077V typical. Not a broken divider. Account for reference/resistor tolerances against U2's5.5V input ceiling. Review EN/UVLO and actual battery range.
+- Camera host caps intentionally omitted; complete Arducam board has local support circuitry. Laser/expansion local bulk is load/cable dependent; do not add arbitrary capacitance without current/inrush analysis.
+
+### Remaining completion work
+
+- USB D+/D- reach U5 pads14/13; CC1/CC2 each have5.1k to GND. All four J3 shell pads now grounded. Add USB low-capacitance ESD protection and reserve22/33-ohm data series footprints near MCU per Espressif reference. Existing C10 provides USB-input capacitance; budget total USB inrush/load before more VBUS capacitors.
+- Expansion GPIO48 CS reaches J9 but has no pull-up: add10k to the unified3.3V rail. Add optional/DNP I2C pull-up footprints for GPIO4/5 if desired; coordinate attached-device pull-ups. No fixed device load/current allocation is documented yet.
+- Debug: EN RC10k/1uF, RESET/BOOT, UART0 header, LED gate100k pull-down and GPIO17/18/21 paths are present. Power LED cathode goes directly to GND; other LED cathodes go to MOSFET drain. Finish selected LED value/MPN consistency (LED1 Value differs from its NCD0805R1 MPN),1k values/footprints, optional BOOT pull-up and test pads. Keep3.3V recovery pin as reference, not adapter power input.
+- Verify J3 exact C2927037 drawing against footprint named C9900008089; verify actual camera/laser/FC cable pin numbering and mechanical mounting. FC5V position is intentionally NC. Rename4pinJST1 to a normal unused J reference and update PCB correspondence.
+- Preserve PSRAM GPIO35/36/37 isolation and boot straps; U5 MPN field is N16R8 but Value is generic. Make variant explicit for purchasing.
+- Fix top-level stale2S, buck-only laser and SPI-flight-controller text: active design is4S input, SYS_5V laser (USB or buck), UART FC telemetry. Retain only notes that match the saved circuit.
+- ERC returned270 findings:109 off-grid endpoints,65 unconnected wire endpoints,91 unspecified-pin type conflicts,5 footprint/filter issues. Remove tiny stray wire stubs and repair on-grid connections; correct imported symbol electrical types and review existing ERC exclusions rather than blanket-ignore conflicts. Re-run ERC/netlist after repairs.
+- Finalize actual input protection ratings, capacitor derating,1A3.3V peak-load budget, USB source limits, connector/cable current and recovery operation before PCB release. PCB layout/thermal/signal validation is outside this schematic review.
+
+Sources: [Espressif module datasheet](https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf), [TI TPS54302](https://www.ti.com/lit/ds/symlink/tps54302.pdf), [TI TPS6216x](https://www.ti.com/lit/ds/symlink/tps62160.pdf), [TI TPS2116](https://www.ti.com/lit/ds/symlink/tps2116.pdf), [L1 C1043](https://www.lcsc.com/product-detail/C1043.html), [L2 C1046](https://jlcpcb.com/partdetail/Sunlord-SDFL2012S100KTF/C1046).

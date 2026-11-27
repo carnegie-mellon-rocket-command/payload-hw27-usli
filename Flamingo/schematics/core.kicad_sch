@@ -1278,6 +1278,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "add decoupling cap\n"
+		(exclude_from_sim no)
+		(at 72.644 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5d47fe22-0bd7-4896-840c-6985753042e2")
+	)
+	(text "PSRAM DONT TOUCH\n"
+		(exclude_from_sim no)
+		(at 149.352 73.406 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "828a3843-0bf1-4147-a313-449b55dad2ac")
+	)
 	(no_connect
 		(at 138.43 71.12)
 		(uuid "020ac186-587f-4dd2-b625-374bb3555268")
@@ -1354,7 +1374,7 @@
 			)
 		)
 	)
-	(global_label "+3V3"
+	(global_label "3V3"
 		(shape input)
 		(at 95.25 48.26 180)
 		(fields_autoplaced yes)
@@ -1366,7 +1386,7 @@
 		)
 		(uuid "9182849c-ed55-42f9-9877-0bbf69d9dec9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 87.1848 48.26 0)
+			(at 88.7572 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1400,7 +1420,7 @@
 			)
 		)
 	)
-	(global_label "+3V3"
+	(global_label "3V3"
 		(shape bidirectional)
 		(at 55 96.11 0)
 		(effects
