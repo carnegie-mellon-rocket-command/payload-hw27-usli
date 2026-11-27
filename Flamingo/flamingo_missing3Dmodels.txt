@@ -1,0 +1,9 @@
+### Missing 3D models - created on 2026-11-27 15:54
+### Printed by checking_3D_models plugin
+Board file: C:/Users/sikap/OneDrive/Documents/GitHub/payload-hw27-usli/Flamingo/flamingo.kicad_pcb
+3D missing models written to:
+C:\Users\sikap\OneDrive\Documents\GitHub\payload-hw27-usli\Flamingo\flamingo_missing3Dmodels.txt
+-------
+-------
+NUM of 3D missing models:0
+checked extensions ['.stp', '.step', '.stpZ']

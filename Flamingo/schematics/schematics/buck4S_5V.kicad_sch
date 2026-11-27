@@ -1681,7 +1681,7 @@
 		(dnp no)
 		(uuid "44c883ec-6dc1-4d06-a35b-8b024334b018")
 		(property "Reference" "C18"
-			(at 204.47 126.365 0)
+			(at 201.422 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1702,7 +1702,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 204.47 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -1734,7 +1734,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2318903"
+		(property "LCSC Part #" "C1681"
 			(at 204.47 123.19 90)
 			(hide yes)
 			(show_name no)

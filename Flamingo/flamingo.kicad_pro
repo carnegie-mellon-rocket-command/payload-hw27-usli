@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 0.65,
+          "height": 0.65,
+          "width": 0.65
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -614,9 +614,9 @@
           "show": false
         },
         {
-          "group_by": true,
-          "label": "LCSC Part #",
-          "name": "LCSC Part #",
+          "group_by": false,
+          "label": "LCSC Part",
+          "name": "LCSC Part",
           "show": true
         },
         {
@@ -630,6 +630,12 @@
           "label": "MPN",
           "name": "MPN",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": true
         },
         {
           "group_by": false,
@@ -692,7 +698,7 @@
         "uuid": "817f49eb-0105-475d-aa60-c8a0ced591cc"
       }
     ],
-    "used_designators": "10K1-2,J1-3,J6-10,resetablefuse1,#PWR1-4,#PWR7-60,U1-3,U5,4SPlug1,75K1,Buckconverter1,C1-2,C8,C12-17,RPolarity1,TVS1,L1,.1uf1-2,10uf1-2,10uH1,H1-4,47uf1,100k1,CN1-2,2.2uH1,22uf1-3,33k1,4pinJST1,R10,R12-20,SW1-2,LED1-3,Q1-2,F1",
+    "used_designators": "10K1-2,J1-3,J6-10,resetablefuse1,#PWR1-4,#PWR7-63,U1-3,U5,4SPlug1,75K1,Buckconverter1,C1-2,C8,C12-17,RPolarity1,TVS1,L1,.1uf1-2,10uf1-2,10uH1,H1-4,47uf1,100k1,CN1-2,2.2uH1,22uf1-3,33k1,4pinJST1,R10,R12-20,SW1-2,LED1-3,Q1-2,F1",
     "variants": []
   },
   "sheets": [

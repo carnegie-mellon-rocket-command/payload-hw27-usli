@@ -1,0 +1,7 @@
+(version 1)
+
+# Accept the existing locating-hole clearance inside the USB-C footprint only.
+(rule "J3 locating holes to adjacent pads"
+    (condition "A.memberOfFootprint('J3') && B.memberOfFootprint('J3') && A.Type == 'Pad' && B.Type == 'Pad' && !A.isPlated() && A.Pad_Number == '' && (B.Pad_Number == 'A1B12' || B.Pad_Number == 'A4B9' || B.Pad_Number == 'B1A12' || B.Pad_Number == 'B4A9')")
+    (constraint hole_clearance (min 0.25mm))
+    (severity ignore))
