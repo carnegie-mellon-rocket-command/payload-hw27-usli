@@ -1088,17 +1088,17 @@
 		)
 		(uuid "f5791952-7ee8-47dc-b815-7e4f9dcdc495")
 	)
-	(label "USB_D_P_PORT"
-		(at 157.48 120.65 0)
+	(label "USB_PORT_P"
+		(at 157.48 120.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "3c0736c0-ed92-4178-8bcb-b30ca0614e24")
+		(uuid "18c7200e-145f-4698-beef-948f3e9c4795")
 	)
-	(label "USB_D_P_PORT"
+	(label "USB_PORT_P"
 		(at 119.38 110.49 180)
 		(effects
 			(font
@@ -1108,17 +1108,17 @@
 		)
 		(uuid "a622b95b-5f50-46bb-ad2b-b51003f8a605")
 	)
-	(label "USB_D_N_PORT"
-		(at 157.48 142.24 0)
+	(label "USB_PORT_N"
+		(at 157.48 142.24 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "d48da5aa-5d59-414e-8bf9-4011f2fa9bef")
+		(uuid "e3e760d9-172c-415f-a987-93aba4ced287")
 	)
-	(label "USB_D_N_PORT"
+	(label "USB_PORT_N"
 		(at 118.11 105.41 180)
 		(effects
 			(font
