@@ -11,6 +11,161 @@
 		(comment 1 "Designed by Simon Kaplinsky")
 	)
 	(lib_symbols
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "EasyEDA:SM05B-GHS-TB"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -371,10 +526,24 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction (at 121.92 106.68) (diameter 0) (color 0 0 0 0) (uuid "beae41d9-2f12-466f-a63d-ca622cc81be7"))
+	(junction (at 121.92 127) (diameter 0) (color 0 0 0 0) (uuid "b3cc1776-cf8f-4951-959a-d12162e94329"))
+	(text "Place C37 and C38 near CN1 on the PCB." (exclude_from_sim no) (at 121.92 143.51 0) (effects (font (size 1.27 1.27))) (uuid "4bad4abe-3f91-4ad9-a19b-aa103765418d"))
+	(wire (pts (xy 121.92 101.6) (xy 121.92 106.68)) (stroke (width 0) (type default)) (uuid "a8672cfc-31a2-4c3c-8239-4097f1e8f0e4"))
+	(wire (pts (xy 109.22 106.68) (xy 121.92 106.68)) (stroke (width 0) (type default)) (uuid "39c71386-2a7f-4d3b-8a45-2062c7942c11"))
+	(wire (pts (xy 121.92 106.68) (xy 134.62 106.68)) (stroke (width 0) (type default)) (uuid "0fb42612-3ffe-48b7-b5e7-1fdf3ac14e18"))
+	(wire (pts (xy 109.22 106.68) (xy 109.22 113.03)) (stroke (width 0) (type default)) (uuid "0e9ff2db-a4b7-4e04-98d5-f2735060c023"))
+	(wire (pts (xy 134.62 106.68) (xy 134.62 113.03)) (stroke (width 0) (type default)) (uuid "e89cb3c2-d0de-4c2a-833d-4deab1fc1d22"))
+	(wire (pts (xy 109.22 120.65) (xy 109.22 127)) (stroke (width 0) (type default)) (uuid "c9f7a2f5-636b-4b62-b65b-7bc8559a9a10"))
+	(wire (pts (xy 134.62 120.65) (xy 134.62 127)) (stroke (width 0) (type default)) (uuid "6bb66e61-1ddc-421b-934e-68a5d4190b1b"))
+	(wire (pts (xy 109.22 127) (xy 121.92 127)) (stroke (width 0) (type default)) (uuid "29277044-0860-4c4e-b149-4628bdc8e1b9"))
+	(wire (pts (xy 121.92 127) (xy 134.62 127)) (stroke (width 0) (type default)) (uuid "178d5066-ef9f-4c18-9ee1-90dc3bcf6344"))
+	(wire (pts (xy 121.92 127) (xy 121.92 132.08)) (stroke (width 0) (type default)) (uuid "20c7d6cd-1a74-4da6-bb9b-fe002467801e"))
 	(no_connect
 		(at 125.73 72.39)
 		(uuid "ff62cc62-b42c-4894-826e-e4ef9023755c")
 	)
+	(global_label "3V3" (shape input) (at 121.92 101.6 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "40d94059-9a97-43c8-9c59-454c6d56ced2"))
 	(global_label "3V3"
 		(shape input)
 		(at 125.73 80.01 0)
@@ -420,6 +589,67 @@
 			(justify left)
 		)
 		(uuid "7dca6e58-7cfa-4a31-9584-e147bc1830f2")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 109.22 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c02455a-1f4c-4e77-9bd5-966d53ac1a39")
+		(property "Reference" "C37" (at 113.03 115.57 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "22uF" (at 113.03 118.11 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 109.22 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 109.22 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Unpolarized capacitor" (at 109.22 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C45783" (at 109.22 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "5e3b3434-2964-4b27-bca0-92256aa0c9fb"))
+		(pin "2" (uuid "4d79675b-c9c3-4e8f-9134-37a480abb0a3"))
+		(instances (project "flamingo" (path "/817f49eb-0105-475d-aa60-c8a0ced591cc/918c4410-8d7c-4e5e-a307-c1922c92e6c2" (reference "C37") (unit 1))))
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 134.62 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d0fe8b2-0ac3-4606-b8e8-67106a8ee60c")
+		(property "Reference" "C38" (at 138.43 115.57 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "0.1uF" (at 138.43 118.11 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 134.62 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 134.62 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Unpolarized capacitor" (at 134.62 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC Part #" "C28233" (at 134.62 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "e967f4d4-552b-4514-9c1d-10267f6c6b26"))
+		(pin "2" (uuid "d311ff96-553a-470c-82df-eb555ba30006"))
+		(instances (project "flamingo" (path "/817f49eb-0105-475d-aa60-c8a0ced591cc/918c4410-8d7c-4e5e-a307-c1922c92e6c2" (reference "C38") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 121.92 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "17ae11a5-5a8e-41a0-90a6-a8d682fd718d")
+		(property "Reference" "#PWR064" (at 121.92 138.43 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 121.92 137.16 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 121.92 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 121.92 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground" (at 121.92 132.08 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "38525b00-2084-4882-b2f2-a21634812dc2"))
+		(instances (project "flamingo" (path "/817f49eb-0105-475d-aa60-c8a0ced591cc/918c4410-8d7c-4e5e-a307-c1922c92e6c2" (reference "#PWR064") (unit 1))))
 	)
 	(symbol
 		(lib_id "power:GND")
