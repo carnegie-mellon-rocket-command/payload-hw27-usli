@@ -1309,6 +1309,10 @@
 		(uuid "931d9a09-d390-4fd4-99c0-010041e20407")
 	)
 	(no_connect
+		(at 95.25 68.58)
+		(uuid "c266445d-597d-46a0-9a32-9f361b6ee03e")
+	)
+	(no_connect
 		(at 132.08 92.71)
 		(uuid "e0ce9cdd-7c7c-45c5-b5dd-1a5fd4da9ff0")
 	)
@@ -1552,17 +1556,6 @@
 			(justify left)
 		)
 		(uuid "4e0f6cb8-c79a-4a4c-b971-f376f57b104e")
-	)
-	(hierarchical_label "DIAG_LED_EN"
-		(shape output)
-		(at 95.25 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "50eacb58-1fdc-40c2-8003-16720952297f")
 	)
 	(hierarchical_label "LASER_RX"
 		(shape input)

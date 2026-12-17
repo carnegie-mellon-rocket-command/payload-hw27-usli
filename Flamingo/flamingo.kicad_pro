@@ -303,6 +303,18 @@
   "erc": {
     "erc_exclusions": [
       [
+        "lib_symbol_mismatch|1016000|749300|33faf258-3b82-44a0-8cf1-eb0a631380e6|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "lib_symbol_mismatch|1219200|774700|d9d77fa0-fe70-4866-bf13-a251b1d14c1b|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
+        "lib_symbol_mismatch|914400|762000|21049175-1b40-4793-959e-384b25984c82|00000000-0000-0000-0000-000000000000|||",
+        ""
+      ],
+      [
         "pin_to_pin|1752600|698500|0e0504c3-4dba-4fc2-9268-894f18a9494f|fe0e9faa-cfdb-4160-8155-2f9e9ad318a3|/817f49eb-0105-475d-aa60-c8a0ced591cc/c5e44d0c-2cd4-4f2b-9527-a93aaaabc021|/817f49eb-0105-475d-aa60-c8a0ced591cc/c5e44d0c-2cd4-4f2b-9527-a93aaaabc021|/817f49eb-0105-475d-aa60-c8a0ced591cc/c5e44d0c-2cd4-4f2b-9527-a93aaaabc021",
         "Purposefully tying together"
       ],
@@ -748,7 +760,7 @@
         "uuid": "817f49eb-0105-475d-aa60-c8a0ced591cc"
       }
     ],
-    "used_designators": "10K1-2,J1-3,J6-10,resetablefuse1,#PWR1-4,#PWR7-63,U1-3,U5,4SPlug1,75K1,Buckconverter1,C1-2,C8,C12-17,RPolarity1,TVS1,L1,.1uf1-2,10uf1-2,10uH1,H1-4,47uf1,100k1,CN1-2,2.2uH1,22uf1-3,33k1,4pinJST1,R10,R12-20,SW1-2,LED1-3,Q1-2,F1",
+    "used_designators": "10K1-2,J1-3,J6-10,resetablefuse1,#PWR1-4,#PWR7-63,U1-3,U5,4SPlug1,75K1,Buckconverter1,C1-2,C8,C12-17,RPolarity1,TVS1,L1,.1uf1-2,10uf1-2,10uH1,H1-4,47uf1,100k1,CN1-2,2.2uH1,22uf1-3,33k1,4pinJST1,#FLG1,R10,R12-20,SW1-2,LED1-3,Q1-2,F1",
     "variants": []
   },
   "sheets": [
