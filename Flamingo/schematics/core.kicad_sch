@@ -2130,7 +2130,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 55.118 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -2163,7 +2163,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C17414"
+		(property "LCSC Part #" "C25804"
 			(at 53.34 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2381,7 +2381,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 66.3448 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -2414,7 +2414,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C28233"
+		(property "LCSC Part #" "C14663"
 			(at 67.31 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2799,7 +2799,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 78.66 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2830,7 +2830,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C28323"
+		(property "LCSC Part #" "C15849"
 			(at 73.66 104.14 0)
 			(hide yes)
 			(show_name no)

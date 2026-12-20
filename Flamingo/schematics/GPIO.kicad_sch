@@ -1529,7 +1529,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 139.7 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1540,7 +1540,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C17673.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C23162.html"
 			(at 139.7 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1561,7 +1561,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C17673"
+		(property "LCSC Part #" "C23162"
 			(at 139.7 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2188,7 +2188,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 65.532 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -2221,7 +2221,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C17414"
+		(property "LCSC Part #" "C25804"
 			(at 67.31 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2280,7 +2280,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2291,7 +2291,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C17673.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C23162.html"
 			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2312,7 +2312,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C17673"
+		(property "LCSC Part #" "C23162"
 			(at 139.7 86.36 0)
 			(hide yes)
 			(show_name no)
