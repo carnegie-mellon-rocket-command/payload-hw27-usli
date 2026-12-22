@@ -2,3 +2,10 @@ Flamingo/.history/
 Flamingo/~flamingo.kicad_pcb.lck
 Flamingo/~flamingo.kicad_pro.lck
 Flamingo/~flamingo.kicad_sch.lck
+
+# Flamingo local KiCad state, backups and generated diagnostics
+Flamingo/*.kicad_prl
+Flamingo/*-backups/
+Flamingo/_restore_backup_*/
+Flamingo/libraries/EasyEDA/EasyEDA.bak
+Flamingo/*missing3Dmodels.txt
