@@ -164,173 +164,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EasyEDA:P6KE20A_C499762"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "P6KE20A_C499762"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "EasyEDA:DO-15_BD3.1-L6.7-P10.70-D0.9-RD"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/New-Arrivals_SMC-Sangdest-Microelectronicstronic-Nanjing-P6KE20A_C499762.html"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "SMC(桑德斯)"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "P6KE20A"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part #" "C499762"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "TVS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "P6KE20A_C499762_0_1"
-				(polyline
-					(pts
-						(xy -2.29 2.29) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.25 -2.29)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.52) (xy -1.27 0) (xy 1.27 1.78) (xy 1.27 -1.52)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "EasyEDA:RVT1V470M0605"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -529,6 +362,186 @@
 					(at 3.81 0 180)
 					(length 2.54)
 					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EasyEDA:SMCJ17A_C4154611"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SMCJ17A_C4154611"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "EasyEDA:DO-214AB_L6.9-W5.9-LS7.9-RD"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C4154611.pdf"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TWGMC(迪嘉)"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SMCJ17A"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C4154611"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMCJ17A_C4154611_0_1"
+				(polyline
+					(pts
+						(xy -1.78 2.29) (xy -1.78 2.29) (xy -1.27 1.78) (xy -1.27 -1.78) (xy -0.76 -2.29) (xy -0.76 -2.29)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.78) (xy -1.27 0) (xy 1.27 -1.78) (xy 1.27 1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -845,7 +858,7 @@
 		(at 140.97 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1ad22ebf-ce46-4e0b-8500-5a2c9d3b5fa1")
+		(uuid "1ab59ea9-0593-47f4-b421-06dcc1e922f6")
 	)
 	(junction
 		(at 127 74.93)
@@ -972,7 +985,7 @@
 		(uuid "5872ce99-37e6-452b-aadc-9756d0f7f614")
 	)
 	(symbol
-		(lib_id "EasyEDA:P6KE20A_C499762")
+		(lib_id "EasyEDA:SMCJ17A_C4154611")
 		(at 140.97 80.01 270)
 		(unit 1)
 		(body_style 1)
@@ -981,28 +994,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "129933fc-4501-4c23-8326-4d6d9a1cbcb1")
+		(fields_autoplaced yes)
+		(uuid "1de5f0fc-3a3e-4214-8d11-f89bbe9e8073")
 		(property "Reference" "D1"
-			(at 148.59 79.5 0)
+			(at 144.78 78.7399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "P6KE20A"
-			(at 146.05 79.5 0)
+		(property "Value" "SMCJ17A_C4154611"
+			(at 144.78 81.2799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "EasyEDA:DO-15_BD3.1-L6.7-P10.70-D0.9-RD"
+		(property "Footprint" "EasyEDA:DO-214AB_L6.9-W5.9-LS7.9-RD"
 			(at 133.35 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -1013,7 +1029,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/New-Arrivals_SMC-Sangdest-Microelectronicstronic-Nanjing-P6KE20A_C499762.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C4154611.pdf"
 			(at 130.81 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -1035,7 +1051,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SMC(桑德斯)"
+		(property "Manufacturer" "TWGMC(迪嘉)"
 			(at 128.27 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -1046,7 +1062,7 @@
 				)
 			)
 		)
-		(property "MPN" "P6KE20A"
+		(property "MPN" "SMCJ17A"
 			(at 125.73 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -1057,7 +1073,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C499762"
+		(property "LCSC Part" "C4154611"
 			(at 123.19 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -1068,11 +1084,11 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "79d19c84-71c8-4f21-ba18-0e4e86e2571c")
-		)
 		(pin "1"
-			(uuid "fad17093-ef2d-47f0-9827-24b939327345")
+			(uuid "2670be12-fc99-4f38-afda-0373d41d3a94")
+		)
+		(pin "2"
+			(uuid "553f5cd6-b8ea-44f5-b1a9-1b7e5294f358")
 		)
 		(instances
 			(project "flamingo"

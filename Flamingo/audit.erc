@@ -1,0 +1,31 @@
+ERC report (2026-12-22T20:26:54, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /ESP32-S3 core/
+
+***** Sheet /Power/
+
+***** Sheet /Arducam Mega SPI camera/
+
+***** Sheet /USB programming / JTAG/
+
+***** Sheet /Debug/
+
+***** Sheet /Flight-controller telemetry/
+
+***** Sheet /STA-M020X laser/
+
+***** Sheet /GPIO / I2C / SPI/
+
+***** Sheet /microSD/
+
+***** Sheet /Power/Input Protection/
+
+***** Sheet /Power/4S to 5 V buck/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - None
