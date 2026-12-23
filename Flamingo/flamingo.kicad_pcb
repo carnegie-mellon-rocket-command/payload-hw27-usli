@@ -15621,6 +15621,7 @@
 		(property "Reference" "D1"
 			(at 6.6 0 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "1995f5ab-b1f6-44a9-a27e-19146c023961")
 			(effects
 				(font
