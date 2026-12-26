@@ -1,10 +1,10 @@
 # Flamingo components and interfaces
 
-Updated 2026-11-27.
+[Board guide](README.md) · [System diagram and radio shutoff](../README.md)
 
-Use the [schematic build plan](SCHEMATIC_BUILD_PLAN.md) for the circuit, pinouts and release checks. The [schematic BOM](flamingo.csv) lists the populated designators, footprints and catalog codes. See the [EasyEDA project library](libraries/EasyEDA/README.md) for CAD import instructions.
+Use the [schematic build plan](SCHEMATIC_BUILD_PLAN.md) for the circuit, pinouts and release checks. The [production BOM](production/bom.csv) lists the populated designators, footprints and catalog codes. See the [EasyEDA project library](libraries/EasyEDA/README.md) for CAD import instructions.
 
-Flamingo handles camera capture, laser ranging and payload logging for the tarp-detection system. The AIO supplies navigation and flight control. PCB layout and hardware validation remain.
+Flamingo handles camera capture, laser ranging and payload logging for the tarp-detection system. The AIO supplies navigation and flight control. The board is routed. Hardware validation remains.
 
 ## Current decisions
 
@@ -12,32 +12,16 @@ Flamingo handles camera capture, laser ranging and payload logging for the tarp-
 - **Camera:** Arducam Mega 5MP autofocus, Amazon B0BW7MDVHK, off-board six-wire SPI connection.
 - **Flight controller and ESCs:** [MicoAir743v2-AIO-45A](https://store.micoair.com/product/micoair743v2-aio-45a/), with an external M10G-5883 GPS/compass. Replaces the NxtPX4 V2 and separate ESC board.
 - **Motors:** four [Happymodel EX1404 2750KV](https://www.happymodel.cn/index.php/2021/01/07/happymodel-ex1404-kv2750-kv3500-kv4800-brushless-motor/) brushless motors. Propellers remain to select; thrust and runtime need validation.
-- **Laser** STA-M020X, supplied from Flamingo's 3.3 V rail and configured for 3.3 V UART. See the J1 pinout below.
+- **Laser** STA-M020X, supplied from Flamingo's 3.3 V rail and configured for 3.3 V UART. See the CN1 pinout below.
 - **Power** One removable 4S LiPo. J4 accepts the pack and J10 passes raw battery power to the AIO. Flamingo's power circuit derives SYS_5V and 3V3. Charge the pack externally.
 - **Images:** capture JPEG and decode sequential blocks into a reusable buffer.
-- **Size:** plan around 50 x 80 mm for Flamingo; maximum 50 x 100 mm. This is an allowance, not a completed placement.
+- **Emergency stop** The radio receiver connects directly to the flight computer. The ESP32 has no role in the stop command.
 
 ## Power
 
 Use a standard **4S LiPo (14.8 V nominal, 16.8 V fully charged)**. The selected AIO accepts 3-6S. Flamingo splits raw battery power on the board between J10 and the protected payload branch. Battery capacity, discharge rating, connectors and runtime must account for all four motors and electronics.
 
-```mermaid
-flowchart TD
-    B[Removable 4S battery] --> P[J4 battery input]
-    P --> J10[J10 raw battery output]
-    J10 --> FC[MicoAir743v2-AIO-45A]
-    FC --> M[Four EX1404 2750KV motors]
-    FC --> GPS[External GPS and compass]
-    FC -. UART and ground .-> E
-    P --> FIN[Flamingo input protection]
-    FIN --> V5[Onboard 4S-to-5 V buck regulator]
-    V5 --> S[Power selector - USB preferred - SYS_5V]
-    U[USB 5 V] --> S
-    S --> V3[Flamingo 3.3 V regulator]
-    V3 --> E[ESP32 and microSD]
-    V3 --> C[Arducam Mega camera]
-    V3 --> L[Laser]
-```
+See the [power and signal diagram](../electrical.png).
 
 All boards share ground. The AIO supply and return currents cross the J4-to-J10 board path. The AIO drives the motors and supplies its own accessories. Flamingo's separate regulator branch supplies the payload.
 
@@ -47,8 +31,8 @@ All boards share ground. The AIO supply and return currents cross the J4-to-J10 
 | Flight controller and motors | 4S branch to AIO VBAT/GND; its four ESC channels drive the motors. The AIO 5 V / 2 A output supplies suitable FC peripherals. No separate ESC board is needed. |
 | Flamingo input | Raw 4S/GND enters at J4. The onboard split feeds J10 directly and feeds the payload buck through its input protection. Size the J4-to-J10 path for the AIO and motor load. |
 | Main 3.3 V rail | U1 powers the ESP32, microSD, camera, laser and expansion headers. |
-| Camera rails and logic | The Arducam breakout handles sensor supplies. J5 provides regulated 3.3 V and SPI. |
-| Laser rail | J1 Vin is on 3V3. Verify laser startup and ranging at that voltage under peak load. |
+| Camera rails and logic | The Arducam breakout handles sensor supplies. CN2 provides regulated 3.3 V and SPI. |
+| Laser rail | CN1 Vin is on 3V3. Verify laser startup and ranging at that voltage under peak load. |
 | USB power | U2 selects USB_5V or BUCK_5V with reverse-current blocking to produce SYS_5V for U1. Check the intended USB source's current and inrush limits. The AIO receives raw battery power from J10. |
 | Protection | F1, D2 and D1 protect the payload branch. Verify upstream protection and pack low-voltage handling with the actual pack and loads. |
 
@@ -69,38 +53,9 @@ Verify mating genders and polarity. Rate J4 for the combined load and J10 and it
 
 ### 4S input protection
 
-The active payload protection circuit uses F1, D2, D1 and C8. Confirm the assembly method for the through-hole protection parts when preparing the order.
+F1 (1812L150/33V) and D2 (SS34) feed VBAT_PROT. D1 (SMCJ17A) and C8 (47 µF) connect from that rail to ground at the U4 input. Use the [production BOM](production/bom.csv) for order codes.
 
-| Function | Part / specification | JLCPCB / LCSC | Assembly plan |
-|---|---|---|---|
-| F1 resettable fuse | Bourns MF-R160, 30 V, 1.6 A hold / 3.2 A trip at 23 °C | [C208483](https://jlcpcb.com/partdetail/C208483) | Radial through-hole |
-| D2 reverse-polarity diode | MDD SS34, 40 V, 3 A, SMA/DO-214AC | [C8678](https://jlcpcb.com/partdetail/C8678) | SMD |
-| D1 surge suppressor | SMC P6KE20A, unidirectional, 17.1 V standoff, 27.7 V rated clamp, DO-15 | [C499762](https://jlcpcb.com/partdetail/C499762) | Axial through-hole |
-| C8 input bulk capacitor | Honor RVT1V470M0605, 47 µF / 35 V | [C3344](https://www.lcsc.com/product-detail/C3344.html) | Polarized SMD |
-
-```text
-XT30 positive -> MF-R160 -> SS34 -> VBAT_PROT -> TPS54302 VIN
-                                      |-> P6KE20A -> GND
-                                      |-> 47 uF / 35 V -> GND
-XT30 negative --------------------------> GND
-```
-
-The D2 and D1 cathodes and C8 positive terminal connect to VBAT_PROT. C8 supplements the ceramic input capacitors C3 and C6 at U4.
-
-**Assembly:** the active schematic is the assembly source. J6-J9 are manual headers; debug electronics remain PCBA. Recheck supplier assembly availability before ordering.
-
-**DigiKey purchasing links for the through-hole protection parts**
-
-| Function | Exact part link | Purchasing note |
-|---|---|---|
-| Resettable fuse | [Bourns MF-R160](https://www.digikey.com/en/products/detail/bourns-inc/MF-R160/259972) | Exact BOM part; listed in stock when checked 2026-11-14. |
-| TVS | [SMC P6KE20A](https://www.digikey.com/en/products/detail/smc-diode-solutions/P6KE20A/5993387) | Exact BOM manufacturer/part, but not normally stocked at DigiKey. [Littelfuse P6KE20A](https://www.digikey.com/en/products/detail/littelfuse-inc/P6KE20A/285930) was listed in stock in single quantities; alternate manufacturer, same listed 17.1 V standoff / 27.7 V clamp and DO-15 family. Confirm its dimensions and transient ratings before substitution. |
-
-**Tradeoff and remaining work:** the SS34 drops some voltage and dissipates heat (for example, 0.5 A x 0.4 V = 0.2 W). Finalize battery-side load current, PTC temperature derating, diode cooling and TVS/layout behavior. The PTC has a 40 A maximum fault-current rating and is not automatically a substitute for a properly rated fuse near the LiPo in Flamingo's branch. The TVS's rated clamp is not a guarantee that every transient stays below the buck's limit. This circuit does not provide battery undervoltage cutoff or controlled inrush; those remain separate design decisions.
-
-**Do not use the earlier quoted C-number substitutions:** C369156 is a 160 mA-hold PTC, C70072 is a 350 mA/16 V PTC, C8056 is a 3.3 V zener, C72482 is a 10 uF/100 V capacitor, and C134738 is a 470 uF/6.3 V capacitor. They do not match the originally quoted descriptions. SMAJ22A is not an interchangeable TVS choice: its rated clamp is about 35.5 V, above the TPS54302's 30 V absolute maximum input.
-
-References: [Bourns MF-R datasheet](https://www.bourns.com/docs/product-datasheets/mfr.pdf), [SS34 listing and specifications](https://jlcpcb.com/partdetail/C8678), [SMC P6KE20A specifications](https://www.lcsc.com/product-detail/C499762.html), and [TPS54302 limits](https://www.ti.com/lit/ds/symlink/tps54302.pdf).
+Check PTC derating, diode dissipation and transients at U4 under load. Upstream fault protection and low-voltage handling remain system-level checks.
 
 ## Components
 
@@ -113,8 +68,8 @@ JLC links identify catalog entries. Recheck stock, price and assembly eligibilit
 | Motors | Four [Happymodel EX1404 2750KV](https://www.happymodel.cn/index.php/2021/01/07/happymodel-ex1404-kv2750-kv3500-kv4800-brushless-motor/) | Selected 4S brushless motors; three phase wires per motor connect to its AIO ESC channel. Props and total vehicle thrust remain unvalidated. |
 | GPS/compass | [MicoAir M10G-5883](https://store.micoair.com/product/m9-m10-gps-module/) | Retained: 5 V module with UBX UART GPS and QMC5883L I2C compass. Connect to AIO UART3 / GPS1 (ArduPilot SERIAL3) plus I2C. See wiring below; Flamingo gets navigation over telemetry. |
 | Camera | Arducam Mega 5MP autofocus B0BW7MDVHK | Dedicated SPI GPIO7-10, off-board |
-| Camera connector / supplies | J5 1x6 2.54mm, 3V3/GND, R13 | Connect by module labels |
-| Laser | STA-M020X per supplied manual | External module on J1, a 5-position JST GH carrier footprint. Verify module-side connector and harness. About 14 g, diameter 23 x 47 mm. |
+| Camera connector / supplies | CN2 six-contact JST XH, 3V3/GND, R13 | Connect by module labels |
+| Laser | STA-M020X per supplied manual | External module on CN1, a 5-position JST GH carrier footprint. Verify module-side connector and harness. About 14 g, diameter 23 x 47 mm. |
 | microSD socket | XUNPU TF-115-BCP9 - [C720505](https://jlcpcb.com/partdetail/Xunpu-TF_115BCP9/C720505) | Placed as J2, 3.3 V SPI. `EasyEDA:TF-SMD_TF-115-BCP9`; R1-R5 are five 10k pull-ups, 0805 / C17414. CD pin 9 intentionally unused; VSS and shell contacts grounded. Local C12/C17 decoupling and parent-sheet SPI connections are implemented. |
 | USB-C | DEALON USB-TYPE-C-017 - [C2927037](https://jlcpcb.com/partdetail/DEALON-USB_TYPE_C017/C2927037) | Placed on USB programming / JTAG sheet; right-angle SMT, 16 contacts. Assigned footprint `EasyEDA:USB-TYPE-C-SMD_C9900008089` must be checked against this exact MPN. CC pull-downs, paired data contacts, grounded shell, Q2 data ESD and R23/R24 series resistors are implemented. Qualified 5 V USB source required; see power limits in the build plan. |
 | USB ESD | TECH PUBLIC TPD2E2U06DCKR-TP, C5350871 | Implemented as Q2 on the connector side of 22-ohm R23/R24. |
@@ -147,21 +102,21 @@ The [module manual](../SAT-M020X%20LRF%20Module.pdf), pp. 2–3 and 7–9, ident
 
 | Property | Datasheet value / design implication |
 |---|---|
-| Power | Manual specifies 3–5 V input and recommends 5 V. J1 uses 3V3. Verify startup and measurement current from the actual module, including rail droop. |
+| Power | Manual specifies 3–5 V input and recommends 5 V. CN1 uses 3V3. Verify startup and measurement current from the actual module, including rail droop. |
 | Serial logic | TTL UART, factory I/O voltage 3.3 V, configurable. Verify the received module's setting before connecting directly to the ESP32. |
 | Defaults | 19200 baud, slave address `0x10`, automatic result output after ranging. Confirm serial framing and actual settings on the received unit. |
 | Range / rate | 5 m minimum; advertised 2000 m for buildings and 1500 m for trees; 1-3 Hz. Tarp range in daylight still needs testing. |
 | Accuracy | Manual claims +/-1 m; 0.1 m data steps are resolution, not 0.1 m accuracy. |
 
-J1 uses a 5-position JST GH BM05B-GHS-TBT footprint. Use a pin-for-pin harness. The schematic net names describe the ESP32's RX and TX.
+CN1 uses a 5-position JST GH SM05B-GHS-TBT footprint. Use a pin-for-pin harness. The schematic net names describe the ESP32's RX and TX.
 
 | Module contact | Signal | Current board contact |
 |---|---|---|
-| 1 | GND | J1.1, GND |
-| 2 | Vin | J1.2, 3V3 |
-| 3 | TXD | J1.3, GPIO39 / ESP32 RX |
-| 4 | RXD | J1.4, GPIO38 / ESP32 TX |
-| 5 | ENO, reserved | J1.5, open |
+| 1 | GND | CN1.1, GND |
+| 2 | Vin | CN1.2, 3V3 |
+| 3 | TXD | CN1.3, GPIO39 / ESP32 RX |
+| 4 | RXD | CN1.4, GPIO38 / ESP32 TX |
+| 5 | ENO, reserved | CN1.5, open |
 
 Verify connector pitch, pin-1 orientation and harness continuity.
 
@@ -174,9 +129,9 @@ Selected camera is the [Arducam Mega 5MP autofocus, B0BW7MDVHK](https://www.amaz
 
 ### Wiring
 
-J5 is a standard 1x6 2.54mm host header. Use a short detachable six-wire cable and connect to the camera's printed labels. Host pin numbers below do not establish the physical camera connector order; verify the supplied cable/module before power.
+CN2 is an S6B-XH-A right-angle connector. Use a short detachable six-wire cable and connect to the camera's printed labels. Host pin numbers below do not establish the physical camera connector order; verify the supplied cable/module before power.
 
-| J5 host pin | Net | Camera label | ESP32 GPIO |
+| CN2 host pin | Net | Camera label | ESP32 GPIO |
 |---|---|---|---|
 | 1 | 3V3 | VCC | - |
 | 2 | GND | GND | - |
@@ -185,13 +140,13 @@ J5 is a standard 1x6 2.54mm host header. Use a short detachable six-wire cable a
 | 5 | CAM_MOSI | MOSI | 10 |
 | 6 | CAM_CS | CS | 7 |
 
-Dedicated SPI keeps camera traffic separate from the SD bus. R13 (10 kΩ) pulls CS to 3V3 at startup. The breakout provides its own decoupling.
+Dedicated SPI keeps camera traffic separate from the SD bus. R13 (10 kΩ) pulls CS to 3V3 at startup. Check supply stability at the module.
 
 ### Firmware and verification
 
 Use the Arducam Mega SDK in SPI mode 0. Start slowly and validate operation up to 8 MHz. Observe the SDK's CS timing and burst-read dummy-byte rules. Test identity, JPEG capture and autofocus. Store compressed JPEG in PSRAM or stream and decode blocks into a reusable buffer. A full 5 MP RGB565 image exceeds 8 MiB.
 
-Check total 3.3 V current during autofocus, SD writes and ESP32 activity. Secure the cable with strain relief. Verify capture and transfer latency on hardware. The four SPI signals use hierarchical connections, and J5 uses the global 3V3 and GND nets.
+Check total 3.3 V current during autofocus, SD writes and ESP32 activity. Secure the cable with strain relief. Verify capture and transfer latency on hardware. The four SPI signals use hierarchical connections, and CN2 uses the global 3V3 and GND nets.
 
 ### Sources
 
@@ -206,13 +161,13 @@ Check total 3.3 V current during autofocus, SD writes and ESP32 activity. Secure
 | Camera SPI | GPIO7 CS, GPIO8 SCK, GPIO9 MISO, GPIO10 MOSI |
 | USB Serial/JTAG | 19 D-, 20 D+ |
 | FC telemetry | 1 TX -> AIO UART4 RX; 2 RX <- UART4 TX; common ground. PX4 TELEM2 / ArduPilot SERIAL4. |
-| Laser UART | GPIO38 TX and GPIO39 RX. Use the J1 harness map above. |
+| Laser UART | GPIO38 TX and GPIO39 RX. Use the CN1 harness map above. |
 | Shared SPI | 40 SCLK, 41 MOSI, 42 MISO |
 | microSD CS | GPIO47, pulled high by R2 |
 | Expansion SPI CS | GPIO48 on J9, pulled high by R19 |
 | GPIO header J7 | GPIO6 and GPIO11–16 |
 | I²C header J8 | GPIO4 SDA and GPIO5 SCL, pulled high by R21/R22 |
-| Diagnostics | GPIO17 LED enable, GPIO18 status, GPIO21 heartbeat |
+| Diagnostics | GPIO18 fault, GPIO21 heartbeat |
 | UART0 recovery J6 | GPIO43 TX, GPIO44 RX, EN and GPIO0 BOOT |
 | Other strapping pins | GPIO3, GPIO45 and GPIO46 open |
 | PSRAM | GPIO35–37 reserved by the N16R8 module |
@@ -259,6 +214,6 @@ Key design references: [S3 module datasheet](https://documentation.espressif.com
 
 ## Diagnostics and expansion
 
-LED3 indicates 3V3 power. GPIO17 enables the LED1/LED2 current return through Q1. GPIO21 drives heartbeat and GPIO18 drives status. R15 is 470 Ω and R16/R17 are 1 kΩ. Debug resistors, LEDs, Q1 and the buttons remain in factory PCBA. J6–J9 are marked for hand soldering and excluded from placement exports.
+LED3 indicates 3.3 V. GPIO18 drives LED1 (fault) and GPIO21 drives LED2 (heartbeat). GPIO17 is unused.
 
 J6 provides UART0 GPIO43/44, EN, BOOT, GND and 3V3 reference. J7 exposes seven general GPIOs, J8 I2C with 4.7k pull-ups, and J9 shared SD SPI with independent GPIO48 CS and 10k pull-up. See the [implemented circuit and pinouts](SCHEMATIC_BUILD_PLAN.md) for numbered contacts, firmware behavior and release checks.
