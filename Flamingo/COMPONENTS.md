@@ -36,7 +36,7 @@ All boards share ground. The AIO supply and return currents cross the J4-to-J10 
 | USB power | U2 selects USB_5V or BUCK_5V with reverse-current blocking to produce SYS_5V for U1. Check the intended USB source's current and inrush limits. The AIO receives raw battery power from J10. |
 | Protection | F1, D2 and D1 protect the payload branch. Verify upstream protection and pack low-voltage handling with the actual pack and loads. |
 
-The downstream regulator is U1 TPS62142RGTR, fixed 3.3 V, supplied from SYS_5V. The battery converter is U4 TPS54302DDCR. See the build plan for implemented support parts and release checks.
+The downstream regulator is U1 TPS62142RGTT, fixed 3.3 V, supplied from SYS_5V. The battery converter is U4 TPS54302DDCR. See the build plan for implemented support parts and release checks.
 
 Sources include the [AIO manual](https://micoair.com/en/docs/flight-controller/micoair743-aio-series/micoair743v2-aio-45a-manual), [motor specifications](https://www.happymodel.cn/index.php/2021/01/07/happymodel-ex1404-kv2750-kv3500-kv4800-brushless-motor/) and [laser manual](../SAT-M020X%20LRF%20Module.pdf).
 
@@ -75,7 +75,7 @@ JLC links identify catalog entries. Recheck stock, price and assembly eligibilit
 | USB ESD | TECH PUBLIC TPD2E2U06DCKR-TP, C5350871 | Implemented as Q2 on the connector side of 22-ohm R23/R24. |
 | Battery splitter | J4 pack input and J10 raw 4S output, both XT30 | Verify mating genders, polarity and current ratings for the onboard power path. |
 | Onboard 5 V buck | TPS54302DDCR - [C311983](https://jlcpcb.com/partdetail/C311983) | Placed in `schematics/schematics/buck4S_5V.kicad_sch` with the implemented 10uH/44uF support circuit and 75pF feedforward capacitor; bench validation remains. 4.5-28 V input, up to 3 A. Prior positive JLC stock check; recheck before ordering. |
-| Main 3.3 V regulator | TPS62142RGTR, C129331 | U1, fixed 3.3 V from SYS_5V; 2.2uH L1, input/output decoupling, 3.3nF soft-start and PG pull-up implemented. |
+| Main 3.3 V regulator | TPS62142RGTT, C2070653 | U1, fixed 3.3 V from SYS_5V; 2.2uH L1, input/output decoupling, 3.3nF soft-start and PG pull-up implemented. |
 | USB/buck power selector | TPS2116DRLR - [C3235557](https://jlcpcb.com/partdetail/C3235557) | Placed as U2: USB_5V to VIN1, Buck_5V to VIN2, MODE to VIN1; PR1 divider drawn with intended 33k/10k values. Both outputs join global `SYS_5V`. Local mux capacitors C9-C11 are implemented. USB input must be qualified 5 V; budget source current and inrush before hardware release. |
 | Battery connectors | XT30PW-M30.G.Y, [C431092](https://jlcpcb.com/partdetail/C431092) | J4 and J10 are right-angle through-hole parts using `EasyEDA:CONN-TH_XT30PW-M`. Confirm harness polarity and mating genders. |
 

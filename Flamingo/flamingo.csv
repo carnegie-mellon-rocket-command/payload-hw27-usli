@@ -33,7 +33,7 @@
 "R21,R22","2","4.7k","","","","Resistor_SMD:R_0805_2012Metric","C17673",""
 "R23,R24","2","22","","","","Resistor_SMD:R_0805_2012Metric","C17561",""
 "SW1,SW2","2","TS-1088-AR02016","","","","EasyEDA:SW-SMD_L3.9-W3.0-P4.45","C720477",""
-"U1","1","TPS62142RGTR","","","","EasyEDA:VQFN-16_L3.0-W3.0-P0.50-TL-EP","C129331",""
+"U1","1","TPS62142RGTT","","","","EasyEDA:VQFN-16_L3.0-W3.0-P0.50-TL-EP","C2070653",""
 "U2","1","TPS2116DRLR","","","","EasyEDA:SOT-583-8_L2.1-W1.6-P0.50-LS1.6-BL","C3235557",""
 "U4","1","TPS54302DDCR","","","","Package_TO_SOT_SMD:SOT-23-6","C311983",""
 "U5","1","ESP32-S3-WROOM-1-N16R8","","","","EasyEDA:WIRELM-SMD_ESP32-S3-WROOM-1","C2913202",""

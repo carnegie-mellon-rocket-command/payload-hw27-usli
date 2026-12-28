@@ -5475,7 +5475,7 @@
     )
   )
 
-  (symbol "TPS62142RGTR"
+  (symbol "TPS62142RGTT"
     (exclude_from_sim no)
     (in_bom yes)
     (on_board yes)
@@ -5487,7 +5487,7 @@
     )
     (property
       "Value"
-      "TPS62142RGTR"
+      "TPS62142RGTT"
       (at 0 -21.59 0)
       (effects (font (size 1.27 1.27) ))
     )
@@ -5500,7 +5500,7 @@
     )
     (property
       "Datasheet"
-      "https://lcsc.com/product-detail/DC-DC-Converters_TI_TPS62142RGTR_TPS62142RGTR_C129331.html"
+      "https://www.lcsc.com/product-detail/C2070653.html"
       (at 0 -26.67 0)
       (hide yes)
       (effects (font (size 1.27 1.27) ))
@@ -5514,14 +5514,14 @@
     )
     (property
       "MPN"
-      "TPS62142RGTR"
+      "TPS62142RGTT"
       (at 0 -31.75 0)
       (hide yes)
       (effects (font (size 1.27 1.27) ))
     )
     (property
       "LCSC Part #"
-      "C129331"
+      "C2070653"
       (at 0 -34.29 0)
       (hide yes)
       (effects (font (size 1.27 1.27) ))
@@ -5533,7 +5533,7 @@
       (hide yes)
       (effects (font (size 1.27 1.27) ))
     )
-    (symbol "TPS62142RGTR_0_1"
+    (symbol "TPS62142RGTT_0_1"
       (rectangle
         (start -8.89 19.05)
         (end 8.89 -19.05)

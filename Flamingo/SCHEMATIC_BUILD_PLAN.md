@@ -12,7 +12,7 @@ Open [flamingo.kicad_sch](flamingo.kicad_sch) for the release hierarchy. It incl
 - J4 is the pack input. J10 is the onboard splitter output and feeds raw 4S and ground to the AIO. On both XT30 connectors, pad 1 is ground and pad 2 is raw 4S. F1 protects the payload branch. Size the J4-to-J10 supply and return copper for the AIO load, and verify the connectors and upstream protection against that load.
 - U4 TPS54302, L2 SMDRH105R-100MT 10uH; input C3 10uF plus C6 100nF; output C4/C5 22uF each; BOOT C7 100nF. R18 100k and R11+R12 13.3k set approximately 5.08 V nominal. C18 75pF C0G is across R18, following TI's 5 V/10uH/44uF reference.
 - U2 TPS2116 selects USB or buck into SYS_5V. C9/C10 are 4.7uF input capacitors, C11 100uF output. R9/R8 33k/10k set USB priority near 4.3 V.
-- U1 TPS62142RGTR supplies 3V3, with L1 SMNR5040-2R2MT 2.2uH. C1 10uF and C16 100nF input; C14 22uF output; C2 3.3nF soft-start; R10 100k PG pull-up. Fixed-output FB, DEF and FSW are grounded; VOS senses 3V3; all ground/EP pads are grounded.
+- U1 TPS62142RGTT supplies 3V3, with L1 SMNR5040-2R2MT 2.2uH. C1 10uF and C16 100nF input; C14 22uF output; C2 3.3nF soft-start; R10 100k PG pull-up. Fixed-output FB, DEF and FSW are grounded; VOS senses 3V3; all ground/EP pads are grounded.
 - U5 ESP32-S3-WROOM-1-N16R8 has local C13 100nF and C15 22uF. EN uses R20 10k and C36 1uF.
 - C37–C40 add 3.3 V decoupling. SD has C12 100 nF and C17 22 µF locally. CN1 laser Vin and CN2 camera VCC are on the 3V3 rail. Include the laser, camera, microSD, ESP32 and attached accessories when checking rail headroom and load transients.
 

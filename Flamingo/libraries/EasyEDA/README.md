@@ -45,7 +45,7 @@ The original plugin and library files were backed up outside the repository at `
 | J2 | C720505 | `EasyEDA:TF-SMD_TF-115-BCP9` |
 | J3 | C2927037 | `EasyEDA:USB-TYPE-C-SMD_C9900008089` |
 | 4pinJST1 | C160404 | `EasyEDA:CONN-SMD_4P-P1.00_SM04B-SRSS-TB-LF-SN` |
-| U1 | C129331 | `EasyEDA:VQFN-16_L3.0-W3.0-P0.50-TL-EP` |
+| U1 | C2070653 | `EasyEDA:VQFN-16_L3.0-W3.0-P0.50-TL-EP` |
 | C8 | C3344 | `EasyEDA:CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD` |
 
 The active schematic also uses standard KiCad footprints. Use the BOM to identify which library supplies each footprint. Confirm land dimensions, mating views and polarity against the exact purchased part before releasing the PCB.

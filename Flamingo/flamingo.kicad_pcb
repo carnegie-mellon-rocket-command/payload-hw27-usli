@@ -2290,7 +2290,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS62142RGTR"
+		(property "Value" "TPS62142RGTT"
 			(at 0 5.4 0)
 			(layer "F.Fab")
 			(uuid "a32d4049-4f43-40b8-91a2-e0dc77b3fcf5")
@@ -2301,7 +2301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/DC-DC-Converters_TI_TPS62142RGTR_TPS62142RGTR_C129331.html"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2070653.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2323,7 +2323,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C129331"
+		(property "LCSC Part #" "C2070653"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2348,7 +2348,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS62142RGTR"
+		(property "MPN" "TPS62142RGTT"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
